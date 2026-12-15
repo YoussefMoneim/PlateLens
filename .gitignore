@@ -21,3 +21,11 @@ secrets.json
 # Uploads / temp
 uploaded_image.jpg
 *.log
+
+# Browser build and private development files
+.cache/
+_site/
+node_modules/
+*.onnx
+.env.*
+!demo/assets/food101.onnx

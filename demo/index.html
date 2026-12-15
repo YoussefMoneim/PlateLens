@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PlateLens — AI Nutrition Assistant</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Use local fallback fonts so the replay needs no third-party requests. -->
 <style>
   :root{
     --paper:#FBF7F0;
@@ -261,7 +259,7 @@
 <body>
 
 <div class="demo-banner">
-  <b>DEMO MODE</b> &nbsp;·&nbsp; Showing real pre-captured agent outputs. The full app runs locally with your own IBM WatsonX key — see GitHub.
+  <b>DEMO MODE</b> &nbsp;·&nbsp; Recorded examples, not live inference. <a style="color:inherit" href="../">Try the on-device model and output checks →</a>
 </div>
 
 <div class="wrap">
@@ -279,7 +277,7 @@
       <button class="card active" data-key="vegan">
         <span class="card-emoji">🥬</span>
         <div class="card-title">Vegan fridge</div>
-        <p class="card-desc">A mixed fridge photo, filtered down to vegan-safe ingredients.</p>
+        <p class="card-desc">A mixed fridge photo, with a saved vegan filter.</p>
         <span class="card-tag">Recipe mode</span>
       </button>
       <button class="card" data-key="keto">
@@ -298,12 +296,12 @@
   </section>
 
   <div class="run-row">
-    <button class="run-btn" id="runBtn">▶ Run the agents</button>
+    <button class="run-btn" id="runBtn">▶ Replay the agents</button>
   </div>
 
   <section class="pipeline-section" id="pipeline">
     <h2 class="pipeline-title">The pass</h2>
-    <p class="pipeline-caption">Each agent does one job, then hands off to the next.</p>
+    <p class="pipeline-caption">Recorded outputs · timings are illustrative, not measured.</p>
     <div class="stations" id="stations"></div>
   </section>
 
@@ -335,7 +333,7 @@ const SCENARIOS = {
       {name:'Ingredient Detection Agent', role:'Vision LLM reads the fridge photo',
        tool:'ExtractIngredientsTool → llama-3-2-90b-vision',
        out:{type:'chips', items:['tomatoes','spinach','chickpeas','red onion','garlic','lemon','olive oil','bell pepper','carrots','cucumber','tofu','basil']}},
-      {name:'Dietary Filter Agent', role:'Removes anything not vegan-safe',
+      {name:'Dietary Filter Agent', role:'Shows the recorded vegan filter',
        tool:'DietaryFilterTool → granite-4-h-small',
        out:{type:'filter', kept:['tomatoes','spinach','chickpeas','red onion','garlic','lemon','olive oil','bell pepper','carrots','cucumber','tofu','basil'], removed:[]}},
       {name:'Recipe Suggestion Agent', role:'Builds recipes from what survived the filter',
@@ -411,7 +409,7 @@ const resetBtn = document.getElementById('resetBtn');
 
 cards.addEventListener('click', e=>{
   const card = e.target.closest('.card');
-  if(!card || running) return;
+  if(!card || running) return; if(runBtn.disabled) resetBtn.click();
   document.querySelectorAll('.card').forEach(c=>c.classList.remove('active'));
   card.classList.add('active');
   current = card.dataset.key;
@@ -429,7 +427,7 @@ resetBtn.addEventListener('click', ()=>{
   stationsEl.innerHTML='';
   resetRow.style.display='none';
   runBtn.disabled=false;
-  runBtn.textContent='▶ Run the agents';
+  runBtn.textContent='▶ Replay the agents';
   window.scrollTo({top:0,behavior:'smooth'});
 });
 
@@ -451,7 +449,7 @@ function stationOutHTML(out){
 function runScenario(sc){
   running = true;
   runBtn.disabled = true;
-  runBtn.textContent = 'Running…';
+  runBtn.textContent = 'Replaying…';
   resultsEl.classList.remove('show');
   resultsEl.innerHTML = '';
   resetRow.style.display='none';
@@ -497,8 +495,8 @@ function showResults(sc){
   if(sc.mode==='recipe'){
     resultsEl.innerHTML = `
       <div class="results-head">
-        <h2>Three recipes, ready to cook</h2>
-        <p>Generated only from ingredients that passed the dietary filter</p>
+        <h2>Three recorded suggestions</h2>
+        <p>The suggestions can introduce missing ingredients. Check availability and allergies before use.</p>
       </div>
       <div class="recipe-grid">
         ${sc.recipes.map(r=>`
@@ -514,7 +512,7 @@ function showResults(sc){
     resultsEl.innerHTML = `
       <div class="results-head">
         <h2>Full nutritional breakdown</h2>
-        <p>Estimated from the dish photo by the analysis agent</p>
+        <p>Unverified model estimates, not measurements or medical advice</p>
       </div>
       <div class="analysis">
         <div class="analysis-dish">${a.dish}</div>
@@ -532,7 +530,7 @@ function showResults(sc){
   }
   resultsEl.classList.add('show');
   running = false;
-  runBtn.textContent = '▶ Run the agents';
+  runBtn.textContent = '▶ Replay the agents';
   resetRow.style.display='block';
   setTimeout(()=>resultsEl.scrollIntoView({behavior:'smooth',block:'start'}),150);
 }
