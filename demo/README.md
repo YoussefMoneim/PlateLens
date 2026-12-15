@@ -1,28 +1,23 @@
-# PlateLens — Interactive Demo
+# PlateLens · model and replay notes
 
-A standalone, zero-dependency showcase of the PlateLens multi-agent pipeline.
+The [main site](https://youssefmoneim.github.io/PlateLens/) runs dish classification and deterministic review in the browser. `/demo/` preserves the recorded CrewAI walkthrough. It needs no service account. Neither page requests IBM credentials. See the [root README](../README.md) for the build, limitations and attributions.
 
-**Why this exists:** the full app calls IBM WatsonX, which needs an API key and costs money per run. This demo lets anyone experience what PlateLens does — the agent pipeline, the dietary filtering, the recipe and nutrition outputs — without any key, any backend, or any cost. The outputs shown are real results captured from local runs of the actual app, then baked into a static page.
+## Re-exporting the model (optional)
 
-It's a single `index.html` file. No build step, no install.
+The browser build uses the tracked `assets/food101.onnx` and checks its SHA-256. For a new conversion, use an isolated Python 3.11 environment with torch 2.7.1, torchvision 0.22.1, numpy 1.26.4, onnx 1.17.0 and protobuf 5.29.5. From the repository root:
 
-## Run it locally
+```sh
+mkdir -p .cache
+curl -fL 'https://huggingface.co/AlexKoff88/mobilenet_v2_food101/resolve/7d05d3878ee7f2aad7ad159018a8e5fdb4953d41/pytorch_model.bin' -o .cache/food.bin
+python scripts/export_model.py
+```
 
-Just open `index.html` in any browser. That's it.
+This explicitly regenerates the tracked export. The script checks the source digest, loads only the weights using the PyTorch restricted loader, removes the distributed-training prefix, enforces a strict state match, sets eval mode and checks the ONNX graph. Conversion tools can change the binary hash; never change the expected hash in `vision.mjs` without testing the new export.
 
-## Deploy it free on GitHub Pages
+For the conversion check I made one RGB tensor per sample: center-fit to 256 square with Pillow, crop the central 224 square, scale by 255, normalize with the training mean and standard deviation and transpose to float32 NCHW. I passed identical bytes to PyTorch and ONNX Runtime Web and compared all logits before softmax. The browser uses canvas resampling, so the end-to-end tests check meaningful ranks and uncertainty rather than asserting identical percentages on different platforms.
 
-1. Push this repo to GitHub (already done if you're reading this there).
-2. Go to the repo **Settings → Pages**.
-3. Under "Build and deployment", set **Source: Deploy from a branch**.
-4. Choose branch `main` and folder `/ (root)` — or set the folder to `/demo` if Pages supports it in your setup. Simplest path: copy `demo/index.html` to the repo root as `index.html` and point Pages at root.
-5. Save. In ~1 minute your demo is live at `https://youssefmoneim.github.io/PlateLens/`.
+## What the tests exercise
 
-## What's a demo vs. the real app
-
-| | Demo (`/demo`) | Full app (`/app.py`) |
-|---|---|---|
-| Runs | In the browser, static | Locally with Gradio |
-| Needs API key | No | Yes (IBM WatsonX) |
-| Data | Real outputs, pre-captured | Live, from your own photos |
-| Purpose | Let anyone see it work | Actually process new images |
+- Unit tests: label order, stable softmax, RGB normalization, invalid files, missing ingredients, ingredients mentioned only in instructions, filter exclusions and arithmetic.
+- End-to-end: real sample inference, selecting a local file with no additional network requests once the model is warm, a broken image, a blocked model request, review corrections, reset, narrow widths and the existing replay.
+- Not tested here: provider access, accuracy on a representative dataset, allergy safety, clinical nutrition or free-form recipe parsing.
