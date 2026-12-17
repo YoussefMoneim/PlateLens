@@ -1,0 +1,4 @@
+{"i": 0, "status": 200, "dish": "Shakshuka", "ingredients": ["tomato sauce", "whole eggs poached in the sauce"], "events": ["Text inference \u00b7 2 confirmed foods"], "elapsed": 0.5}
+{"i": 1, "status": 200, "dish": "Huevos Rancheros", "ingredients": ["flat fried corn tortillas", "fried eggs", "red salsa"], "events": ["Text inference \u00b7 3 confirmed foods"], "elapsed": 0.75}
+{"i": 2, "status": 200, "dish": "Shakshuka", "ingredients": ["tomatoes", "peppers", "eggs softly scrambled into the tomatoes"], "events": ["Text inference \u00b7 3 confirmed foods"], "elapsed": 0.56}
+{"i": 3, "status": 200, "dish": "Shakshuka", "ingredients": ["tomato", "eggs softly scrambled into the tomatoes"], "events": ["Text inference \u00b7 2 confirmed foods"], "elapsed": 0.85}

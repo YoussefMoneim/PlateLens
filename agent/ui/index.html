@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlateLens · Ask about your meal</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>PlateLens<span>.</span></b
+        ><small id="health">Checking local model…</small>
+      </header>
+      <fieldset id="editor">
+        <section id="start">
+          <small>Photo to conversation</small>
+          <h1>What’s on <em>your plate?</em></h1>
+          <p>
+            Choose a sample to analyze it now, or upload your own meal. Then ask
+            about ingredients, portions or substitutions.
+          </p>
+          <div id="examples" role="group" aria-label="Analyze an example photo">
+            <button type="button" aria-label="Analyze Koshari">
+              <img alt="" src="/samples/1.jpg" /><span>Koshari</span>
+            </button>
+            <button type="button" aria-label="Analyze Smoothie bowl">
+              <img alt="" src="/samples/2.jpg" /><span>Smoothie bowl</span>
+            </button>
+            <button type="button" aria-label="Analyze Burger & fries">
+              <img alt="" src="/samples/3.jpg" /><span>Burger & fries</span>
+            </button>
+            <button type="button" aria-label="Analyze Pancakes">
+              <img alt="" src="/samples/4.jpg" /><span>Pancakes</span>
+            </button>
+            <button type="button" aria-label="Analyze Sushi">
+              <img alt="" src="/samples/5.jpg" /><span>Sushi</span>
+            </button>
+            <button type="button" aria-label="Analyze Pizza">
+              <img alt="" src="/samples/6.jpg" /><span>Pizza</span>
+            </button>
+          </div>
+          <p class="dim">
+            Only the photo goes to the model, not its caption. You can correct
+            the result.
+          </p>
+          <div id="drop">
+            <img id="image" hidden alt="Your selected meal" />
+            <div id="pick">
+              <b>Choose a meal photo</b>
+              <p>JPEG, PNG or WebP · up to 6 MiB</p>
+            </div>
+            <input
+              id="file"
+              type="file"
+              aria-label="Choose or replace photo"
+              accept="image/jpeg,image/png,image/webp"
+            />
+          </div>
+          <button id="scan" class="solid" disabled>Read this photo →</button
+          ><button id="manual">Start with ingredients instead</button>
+          <p class="dim">
+            Runs on this Mac. Your photo is processed locally, not uploaded to a
+            cloud provider. No images or conversations are saved by the app.
+          </p>
+        </section>
+        <section id="desk" hidden>
+          <div class="row">
+            <small>Current meal</small><button id="reset">New meal ↗</button>
+          </div>
+          <div class="workspace">
+            <section>
+              <img id="thumb" alt="Meal being discussed" hidden /><label
+                >Dish name · edit if needed<input
+                  id="dish"
+                  maxlength="100"
+                  placeholder="What are you eating?"
+              /></label>
+              <div id="why" class="dim"></div>
+              <h2>Ingredients</h2>
+              <p class="dim">
+                Correct the list before asking. For portion totals, choose a
+                USDA record for each food and enter its weight in grams. A photo
+                alone cannot tell us the weight.
+              </p>
+              <div id="items"></div>
+              <button id="add">+ Add ingredient</button>
+            </section>
+            <section class="chat">
+              <h2>Ask about this meal</h2>
+              <p id="clarification"></p>
+              <label
+                >Preference<select id="diet">
+                  <option value="none">No preset · use conversation</option>
+                  <option value="unrestricted">No restrictions · ignore earlier diet</option>
+                  <option value="vegetarian">Vegetarian</option>
+                  <option value="vegan">Vegan</option>
+                </select></label
+              >
+              <form id="chat">
+                <label
+                  >Your question<textarea
+                    id="question"
+                    maxlength="600"
+                    required
+                    rows="3"
+                    placeholder="Ask a question, describe what you have, or give a constraint…"
+                  ></textarea></label
+                ><button id="ask" class="solid">Ask PlateLens →</button>
+              </form>
+              <div class="row">
+                <span class="dim">Last four turns used for context.</span
+                ><button id="clear">Clear chat</button>
+              </div>
+              <div id="answers" aria-live="polite"></div>
+            </section>
+          </div>
+        </section>
+      </fieldset>
+      <p id="status" role="status"></p>
+      <footer>
+        Experimental · Answers and visual guesses may be wrong. Not for allergy
+        or medical decisions. <br />Local Qwen3.5 2B ·
+        <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noreferrer"
+          >USDA FoodData Central, SR Legacy</a
+        >
+        · Recipe index:
+        <a href="https://www.themealdb.com/" target="_blank" rel="noreferrer"
+          >TheMealDB</a
+        >
+        <details>
+          <summary>Example photo credits</summary>
+          Via Wikimedia Commons. Resized and re-encoded with metadata removed.
+          The adapted Koshari photo is also CC BY-SA 4.0.
+          <ul>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"
+                target="_blank"
+                rel="noreferrer"
+                >Koshari</a
+              >
+              · Dina Said ·
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC BY-SA 4.0</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Smoothie_Bowl_(Unsplash).jpg"
+                target="_blank"
+                rel="noreferrer"
+                >Smoothie bowl</a
+              >
+              · Toa Heftiba ·
+              <a
+                href="https://creativecommons.org/publicdomain/zero/1.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC0</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Klompus_Burger_With_Smoked_Goose_Breast_and_French_Fries.jpg"
+                target="_blank"
+                rel="noreferrer"
+                >Burger & fries</a
+              >
+              · Yotam Nachum ·
+              <a
+                href="https://creativecommons.org/publicdomain/zero/1.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC0</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Millennial_Pink_Pancakes_(Unsplash).jpg"
+                target="_blank"
+                rel="noreferrer"
+                >Pancakes</a
+              >
+              · Alisa Anton ·
+              <a
+                href="https://creativecommons.org/publicdomain/zero/1.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC0</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Sushi_from_La_Perle_Sushi_%28take_away%29_-_Caluire-et-Cuire_-_1.JPG"
+                target="_blank"
+                rel="noreferrer"
+                >Sushi</a
+              >
+              · Benoît Prieur ·
+              <a
+                href="https://creativecommons.org/publicdomain/zero/1.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC0</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Margherita_PIzza_%28Unsplash%29.jpg"
+                target="_blank"
+                rel="noreferrer"
+                >Pizza</a
+              >
+              · Thomas Schweighofer ·
+              <a
+                href="https://creativecommons.org/publicdomain/zero/1.0/"
+                target="_blank"
+                rel="noreferrer"
+                >CC0</a
+              >
+            </li>
+          </ul>
+        </details>
+      </footer>
+    </main>
+  </body>
+</html>

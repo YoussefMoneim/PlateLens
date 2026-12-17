@@ -1,0 +1,6 @@
+{"i":0,"dish":"Couscous Stew","ingredients":["couscous","chickpeas","carrots","green beans","meat","onions","sauce"],"focus":"couscous","question":"Does “couscous” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["couscous"],"elapsed":10.68}
+{"id":169699,"food":"Couscous, dry","excluded":["chickpeas","carrots","green beans","meat","onions","sauce"],"kcal":376}
+{"i":2,"dish":"Tomato-based curry or chutney","ingredients":["tomatoes","onions","green chilies","ground spices","oil or ghee","vegetable pieces","herbs"],"focus":"tomatoes","question":"Does “tomatoes” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomatoes"],"elapsed":9.67}
+{"id":170457,"food":"Tomatoes, red, ripe, raw, year round average","excluded":["onions","green chilies","ground spices","oil or ghee","vegetable pieces","herbs"],"kcal":18}
+{"i":3,"dish":"Biryani","ingredients":["rice","meat","onions","tomatoes","spices","ghee","parsley"],"focus":"rice","question":"Does “rice” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["rice"],"elapsed":7.5}
+{"id":168878,"food":"Rice, white, long-grain, regular, enriched, cooked","excluded":["meat","onions","tomatoes","spices","ghee","parsley"],"kcal":130}

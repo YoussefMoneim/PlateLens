@@ -1,0 +1,12 @@
+{"i":0,"dish":"Baba Ganoush","ingredients":["eggplant","tomato","garlic","olive oil","cilantro","salt","lemon juice","baking soda"],"focus":"cilantro","question":"Is the cilantro chopped or whole?","uncertain":["cilantro"],"elapsed":8.59}
+{"i":0,"withNote":false,"result":{"dish":"Tahini Eggplant Dip","ingredients":["eggplant","tahini","lemon"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.72}}
+{"i":0,"withNote":true,"result":{"dish":"Charred Tahini Eggplant","ingredients":["eggplant","tahini","lemon"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.53}}
+{"i":1,"dish":"hummus","ingredients":["chickpeas","tahini","olive oil","red pepper flakes","parsley","black olives","garlic","lemon juice"],"focus":"garlic","question":"Does this hummus contain garlic?","uncertain":["garlic"],"elapsed":8.25}
+{"i":1,"withNote":true,"result":{"dish":"Lemon Tahini Chickpea Dip","ingredients":["chickpeas","tahini","lemon"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.62}}
+{"i":1,"withNote":false,"result":{"dish":"Lemon Tahini Chickpea Salad","ingredients":["chickpeas","tahini","lemon"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.5}}
+{"i":2,"dish":"Chicken Rice with Sauce","ingredients":["rice","chicken","sauce"],"focus":"chicken","question":"Is the chicken breast or thigh?","uncertain":["chicken"],"elapsed":7.36}
+{"i":2,"withNote":false,"result":{"dish":"Chicken Rice with Spices","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.45}}
+{"i":2,"withNote":true,"result":{"dish":"Chicken Rice with Spiced Tomato Broth","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.55}}
+{"i":3,"dish":"Rice with boiled eggs and carrots","ingredients":["rice","boiled eggs","carrots"],"focus":"carrots","question":"Are the carrots cooked or raw?","uncertain":["carrots"],"elapsed":6.16}
+{"i":3,"withNote":true,"result":{"dish":"Chicken Rice with Marinated Meat","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.53}}
+{"i":3,"withNote":false,"result":{"dish":"Chicken Rice with Spices","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.38}}

@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Baba_Gonoush.JPG",
+    "sha256": "36d9356a34504663bf0d035c445a57b34deed521f1869b416f6900bfbf42daa2",
+    "foods": [
+      "eggplant",
+      "tahini",
+      "lemon"
+    ],
+    "note": "Charred over a flame, peeled and mashed with the other ingredients."
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hummus_with_Olive_Oil.jpg",
+    "sha256": "b165511bde70e5c86492bb67d14be1521efe13b7d4db8b6f7b552fd152cf23ee",
+    "foods": [
+      "chickpeas",
+      "tahini",
+      "lemon"
+    ],
+    "note": "Boiled until soft, then blended into a smooth dip."
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Chicken_Kabsa.jpg",
+    "sha256": "db9d9c49ce23f258916de126e1edd6e6d8bf4777dca96398d511c2a07eea8cf7",
+    "foods": [
+      "chicken",
+      "rice",
+      "spices"
+    ],
+    "note": "The grains absorbed the spiced tomato broth in the same pot as the meat."
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Chicken_biryani.JPG",
+    "sha256": "56e2fd53192217376020eb7549103ab62a4198a1e78408ce2bceeb04a5adbf8f",
+    "foods": [
+      "chicken",
+      "rice",
+      "spices"
+    ],
+    "note": "The partly boiled grains were layered with marinated meat and steamed under a sealed lid."
+  }
+]

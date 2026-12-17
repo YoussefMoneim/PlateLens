@@ -1,0 +1,8 @@
+{"i":0,"dish":"Shakshuka","ingredients":["bread","salad","tomato sauce","eggs"],"focus":"bread","question":"Does “bread” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["bread"],"elapsed":3.06}
+{"i":0,"added":false,"confirmed":["tomato sauce","eggs"],"suggestion":{"dish":"Shakshuka","ingredients":["tomato sauce","eggs"],"events":["Text inference · 2 confirmed foods"],"elapsed":0.78}}
+{"i":1,"dish":"Tortilla Tops","ingredients":["tortillas","eggs","salsa"],"focus":"salsa","question":"Is the Salsa made with tomatoes?","uncertain":["salsa"],"elapsed":2.93}
+{"i":1,"added":false,"confirmed":["tortillas","eggs","salsa"],"suggestion":{"dish":"Breakfast Tacos","ingredients":["tortillas","eggs","salsa"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.42}}
+{"i":2,"dish":"Tomato Stew","ingredients":["tomatoes","peppers"],"focus":"tomatoes","question":"Does “tomatoes” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomatoes"],"elapsed":1.92}
+{"i":2,"added":true,"confirmed":["tomatoes","peppers","eggs"],"suggestion":{"dish":"Shakshuka","ingredients":["tomatoes","peppers","eggs"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.55}}
+{"i":3,"dish":"Turkish stew","ingredients":["tomato","parsley"],"focus":"tomato","question":"Does “tomato” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomato"],"elapsed":1.71}
+{"i":3,"added":true,"confirmed":["tomato","eggs"],"suggestion":{"dish":"Shakshuka","ingredients":["tomato","eggs"],"events":["Text inference · 2 confirmed foods"],"elapsed":0.37}}

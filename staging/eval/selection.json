@@ -1,0 +1,8 @@
+{
+  "candidate": "regional",
+  "correct_out_of_six": {
+    "visual": 2,
+    "regional": 4,
+    "baseline": 1
+  }
+}

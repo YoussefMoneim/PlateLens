@@ -1,6 +1,27 @@
-# PlateLens
+# PlateLens · Review a meal with AI
 
-**[Try PlateLens](https://youssefmoneim.github.io/PlateLens/)** · [Replay the original agent workflow](https://youssefmoneim.github.io/PlateLens/demo/) · [Browser checks](test/browser.mjs)
+**[Launch the live PlateLens demo](https://platelens-staging.platelens-dist.workers.dev/)** · [Architecture and reproduction](staging/README.md) · [Paired experiment](staging/eval/prep/README.md) · [Failure analysis](staging/eval/README.md)
+
+A meal photo can suggest ingredients. It cannot reliably identify a hidden filling, weigh a serving or verify a diet. PlateLens separates those decisions so users can see exactly what went into a nutrition estimate.
+
+## Try it in a minute
+
+1. Consent to cloud processing and choose an example or a non-sensitive photo. Both use live Llama 4 Scout inference. No account or API key is required. Free capacity is limited.
+2. Ask for total calories before reviewing the foods. The service will ask for missing evidence. Correct a guess, or mark it unsure. Add anything missing.
+3. Confirm two foods. Optionally describe how they were cooked and request another dish name. The suggestion is yours to accept or ignore.
+4. Choose USDA records and grams for confirmed foods. Open the estimate to inspect sources. Change a portion and calculate again. Use fictional follow-ups and inspect the tool activity.
+
+## Engineering decisions
+
+- **Vision and conversation.** The browser resizes and strips original photo metadata. The [Worker](staging/worker.mjs) validates input, reserves capacity and invokes Scout. A model selects an action for open questions. Rules can require evidence or block incomplete totals. The browser carries up to four turns.
+- **Nutrition.** [JavaScript tools](staging/tools.mjs) validate food IDs against a 7,793-record USDA SR Legacy snapshot and scale nutrients by grams. Unknowns produce partial estimates. A preparation note cannot silently add calories.
+- **Failure handling.** Server-side counters bound usage. The system returns an error when inference fails. No saved output is substituted. Dietary checks are incomplete and unsuitable for medical decisions.
+- **Evaluation.** On four new images Scout named two dishes directly. With synthetic reviewed ingredients it named three, with or without cooking details. It named baba ghanoush while missing eggplant. See the linked raw results before interpreting these small samples.
+- **Deployment.** Workers Free runs the live demo. [Python and FastAPI](agent/README.md) provide a separate local implementation. Pull-request checks cover the offline builds. Staging deployment is manual.
+
+## Earlier browser-only prototype
+
+**[Try the earlier classifier](https://youssefmoneim.github.io/PlateLens/)** · [Replay the original agent workflow](https://youssefmoneim.github.io/PlateLens/demo/) · [Browser checks](test/browser.mjs)
 
 PlateLens asks two different questions: *What dish does this look like?* and *Does a generated recipe actually use what was in the fridge?* The first runs a vision model in the browser. The second checks saved outputs from the original CrewAI project.
 
