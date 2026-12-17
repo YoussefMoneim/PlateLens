@@ -30,5 +30,5 @@ jobs:
         run: |
           docker run --rm --name preview -d -p 127.0.0.1:8000:8000 platelens-ci
           trap 'docker stop preview' EXIT
-          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:8000/health | python -c 'import json,sys; assert json.load(sys.stdin)["ready"] is False'
+          curl --retry 15 --retry-all-errors --retry-delay 1 --max-time 4 -fsS http://127.0.0.1:8000/health | python -c 'import json,sys; assert json.load(sys.stdin)["ready"] is False'
           curl -fsS http://127.0.0.1:8000/lookup -H 'Content-Type: application/json' -d '{"name":"rice"}' | python -c 'import json,sys; assert json.load(sys.stdin)[0]["id"]==168878'
