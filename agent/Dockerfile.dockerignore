@@ -1,0 +1,16 @@
+**
+!agent/__init__.py
+!agent/api.py
+!agent/engine.py
+!agent/nutrition.py
+!agent/reference.py
+!agent/test*.py
+!agent/requirements.txt
+!agent/foods.json
+!agent/samples/*.jpg
+!agent/samples/CREDITS.txt
+!agent/ui/*.js
+!agent/ui/*.html
+!agent/ui/*.css
+!demo/assets/pizza.jpg
+!demo/assets/sushi.jpg

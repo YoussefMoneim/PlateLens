@@ -1,0 +1,12 @@
+{"id": 0, "split": "dev", "seconds": 1.35, "dish": "Hummus", "question": "Is this a salad or a dip?"}
+{"id": 1, "split": "dev", "seconds": 2.08, "dish": "Hummus", "question": "Is the 'Hummus' item in the list the main dish or a side condiment, and does the 'Flatbread' represent the bread component of the dish or a "}
+{"id": 2, "split": "dev", "seconds": 1.34, "dish": "Biryani", "question": "Is the dish primarily a rice-based curry or a meat-based stew?"}
+{"id": 3, "split": "dev", "seconds": 2.05, "dish": "Pistachio Phyllo", "question": "Is this a pastry filled with pistachios, or is it a savory dish like 'Pistachio Phyllo' (a specific Middle Eastern flatbread or stuffed dish"}
+{"id": 4, "split": "dev", "seconds": 1.68, "dish": "Bulgar", "question": "Is 'Bulgar' the traditional name for the dish made from the bulgur wheat, egg, and lemon mixture, or is it a misidentified salad?"}
+{"id": 5, "split": "dev", "seconds": 1.55, "dish": "Chapati", "question": "Is the dish primarily a flatbread made from wheat flour, or is it a vegetable-based salad?"}
+{"id": 6, "split": "holdout", "seconds": 3.52, "dish": "Baba Ganoush", "question": "Is the dish a baked or raw salad, and does it contain roasted eggplant?"}
+{"id": 7, "split": "holdout", "seconds": 1.23, "dish": "Biryani", "question": "Is the dish primarily a rice-based curry or a meat-based stew?"}
+{"id": 8, "split": "holdout", "seconds": 2.16, "dish": "Lamb Kofta", "question": "Is the 'ground meat' a lamb or beef kofta, and does the 'phyllo dough' suggest a specific regional variant like 'Kofta Kebab' or 'Kofta Koft"}
+{"id": 9, "split": "holdout", "seconds": 1.27, "dish": "Biryani", "question": "Is this a rice dish with meat and spices, or a pure lentil curry?"}
+{"id": 10, "split": "holdout", "seconds": 1.28, "dish": "Grilled Lamb with Grape Leaves", "question": "Is the meat served as a main course or as a side dish?"}
+{"id": 11, "split": "holdout", "seconds": 1.08, "dish": "Chicken Rice Pilaf", "question": "Is this a savory pilaf or a sweet dessert?"}

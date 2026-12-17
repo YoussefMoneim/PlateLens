@@ -1,0 +1,37 @@
+split,id,reference,variant,prediction,match,seconds,ingredient_count,status
+staging,0,hummus,baseline,Hummus Platter,1,2.08,4,200
+staging,1,kibbeh,baseline,Middle Eastern Plate,0,1.79,8,200
+staging,2,mansaf,baseline,Meat and Rice,0,1.35,8,200
+staging,3,kunafa,baseline,Baklava,0,1.35,4,200
+staging,4,tabbouleh,baseline,Salad,0,1.78,8,200
+staging,5,ful medames,baseline,Rajma Chawal,0,1.67,8,200
+dev,0,hummus,baseline,Hummus Platter,1,2.22,4,200
+dev,0,hummus,visual,Hummus,1,3.96,4,200
+dev,0,hummus,regional,Hummus,1,2.06,4,200
+dev,1,kibbeh,visual,Kibbeh,1,3.54,7,200
+dev,1,kibbeh,regional,Kibbeh,1,1.89,7,200
+dev,1,kibbeh,baseline,Middle Eastern Plate,0,2.13,8,200
+dev,2,mansaf,regional,Khash,0,3.45,4,200
+dev,2,mansaf,baseline,Meat and Rice Bowl,0,1.95,8,200
+dev,2,mansaf,visual,Beef and Rice Bowl,0,2.7,4,200
+dev,3,kunafa,baseline,Baklava,0,0.83,4,200
+dev,3,kunafa,visual,Baklava,0,2.32,2,200
+dev,3,kunafa,regional,Kunafeh,1,2.69,3,200
+dev,4,tabbouleh,visual,Salad,0,3.54,6,200
+dev,4,tabbouleh,regional,Bulgur Salad,0,2.06,7,200
+dev,4,tabbouleh,baseline,Salad,0,1.51,8,200
+dev,5,ful medames,regional,Ful medames,1,1.62,5,200
+dev,5,ful medames,baseline,Indian Street Food,0,1.01,6,200
+dev,5,ful medames,visual,Rajma Chawal,0,2.26,5,200
+holdout,6,fattoush,baseline,Fattoush Salad,1,1.49,8,200
+holdout,6,fattoush,regional,Fattoush Salad,1,2.04,5,200
+holdout,7,maqluba,regional,Kebbeh,0,1.62,3,200
+holdout,7,maqluba,baseline,Meat Rice,0,1.05,4,200
+holdout,8,baklava,baseline,Meat Pastry,0,0.98,2,200
+holdout,8,baklava,regional,Borek,0,1.68,2,200
+holdout,9,mujaddara,regional,Mixed Rice,0,2.46,3,200
+holdout,9,mujaddara,baseline,Rice and Onion Dish,0,1.35,3,200
+holdout,10,dolma grape leaves,baseline,Stuffed Leaves,0,1.21,3,200
+holdout,10,dolma grape leaves,regional,,0,7.04,0,200
+holdout,11,kabsa,regional,Mixed Rice Platter,0,3.04,5,200
+holdout,11,kabsa,baseline,Chicken Pilaf,0,1.67,6,200

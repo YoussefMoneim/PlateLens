@@ -1,0 +1,227 @@
+[
+  {
+    "split": "dev",
+    "id": 0,
+    "variant": "baseline",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 0,
+    "variant": "visual",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 0,
+    "variant": "regional",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 1,
+    "variant": "visual",
+    "terms": 7,
+    "unmatched": [
+      "kibbeh"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 1,
+    "variant": "regional",
+    "terms": 7,
+    "unmatched": [
+      "kibbeh"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 1,
+    "variant": "baseline",
+    "terms": 8,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 2,
+    "variant": "regional",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 2,
+    "variant": "baseline",
+    "terms": 8,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 2,
+    "variant": "visual",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 3,
+    "variant": "baseline",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 3,
+    "variant": "visual",
+    "terms": 2,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 3,
+    "variant": "regional",
+    "terms": 3,
+    "unmatched": [
+      "orange strands"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 4,
+    "variant": "visual",
+    "terms": 6,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 4,
+    "variant": "regional",
+    "terms": 7,
+    "unmatched": []
+  },
+  {
+    "split": "dev",
+    "id": 4,
+    "variant": "baseline",
+    "terms": 8,
+    "unmatched": [
+      "bulgar"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 5,
+    "variant": "regional",
+    "terms": 5,
+    "unmatched": [
+      "bell pepper",
+      "leafy greens"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 5,
+    "variant": "baseline",
+    "terms": 6,
+    "unmatched": [
+      "bell pepper"
+    ]
+  },
+  {
+    "split": "dev",
+    "id": 5,
+    "variant": "visual",
+    "terms": 5,
+    "unmatched": [
+      "bell peppers"
+    ]
+  },
+  {
+    "split": "holdout",
+    "id": 6,
+    "variant": "baseline",
+    "terms": 8,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 6,
+    "variant": "regional",
+    "terms": 5,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 7,
+    "variant": "regional",
+    "terms": 3,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 7,
+    "variant": "baseline",
+    "terms": 4,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 8,
+    "variant": "baseline",
+    "terms": 2,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 8,
+    "variant": "regional",
+    "terms": 2,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 9,
+    "variant": "regional",
+    "terms": 3,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 9,
+    "variant": "baseline",
+    "terms": 3,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 10,
+    "variant": "baseline",
+    "terms": 3,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 10,
+    "variant": "regional",
+    "terms": 0,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 11,
+    "variant": "regional",
+    "terms": 5,
+    "unmatched": []
+  },
+  {
+    "split": "holdout",
+    "id": 11,
+    "variant": "baseline",
+    "terms": 6,
+    "unmatched": []
+  }
+]

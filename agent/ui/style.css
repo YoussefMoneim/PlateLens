@@ -1,0 +1,393 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --paper: #fbf7f0;
+  --ink: #1f3d2b;
+  --dim: #506153;
+  --accent: #ac3618;
+  --line: #cfc9ba;
+  --white: #fffefa;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.48 "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+main {
+  width: min(1100px, 91%);
+  margin: auto;
+}
+header,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header {
+  padding: 19px 0;
+  border-bottom: 1px solid var(--ink);
+}
+header b,
+h1,
+h2 {
+  font:
+    normal 32px/1.08 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+header b {
+  font-weight: bold;
+}
+header b span,
+em,
+small {
+  color: var(--accent);
+}
+small {
+  font:
+    600 12px/1.5 Menlo,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+#health {
+  color: var(--dim);
+  text-align: right;
+}
+h1 {
+  font-size: clamp(40px, 5vw, 62px);
+  margin: 10px 0;
+}
+h2 {
+  font-size: 31px;
+  margin: 20px 0 10px;
+}
+.chat h2 {
+  margin-top: 0;
+}
+p {
+  margin: 6px 0 14px;
+  color: var(--dim);
+  text-wrap: pretty;
+}
+fieldset,
+section {
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  margin: 0;
+}
+#start {
+  max-width: 620px;
+  margin: 26px auto;
+  text-align: left;
+}
+#drop {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #f1ebde;
+  border: 1px dashed #92866a;
+  border-radius: 14px;
+  min-height: 98px;
+  overflow: hidden;
+  margin: 20px 0 12px;
+}
+#pick {
+  text-align: center;
+  padding: 25px 5px;
+}
+#pick p {
+  margin: 7px 0;
+  font-size: 14px;
+}
+img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background: #eee9df;
+  border-radius: 12px;
+}
+#file {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+input,
+button,
+textarea,
+select {
+  color: inherit;
+  font: inherit;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+}
+input,
+textarea,
+select {
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  width: 100%;
+  background: var(--white);
+  display: block;
+  margin: 5px 0;
+}
+textarea {
+  resize: vertical;
+}
+label {
+  font-size: 14px;
+  font-weight: 500;
+  display: block;
+  margin-top: 12px;
+}
+label > * {
+  font-size: 16px;
+  font-weight: 400;
+}
+button {
+  background: none;
+  border: none;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 0;
+}
+button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.solid {
+  padding: 13px;
+  width: 100%;
+  border-radius: 9px;
+  background: var(--ink);
+  color: white;
+  margin: 5px 0;
+}
+#drop:focus-within,
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+#desk > .row {
+  margin: 10px 0 15px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 6%;
+}
+.chat {
+  position: sticky;
+  top: 16px;
+}
+.entry {
+  display: grid;
+  grid-template-columns: 1fr 90px 40px;
+  column-gap: 7px;
+  border-top: 1px solid var(--line);
+  padding: 7px 0;
+}
+.entry select {
+  grid-column: 1/-1;
+  font-size: 14px;
+  margin: 1px 0;
+}
+.dim,
+footer,
+details {
+  color: var(--dim);
+  font-size: 14px;
+}
+#why {
+  margin: 10px 0;
+}
+.dim a,
+a {
+  color: var(--ink);
+}
+#status {
+  position: sticky;
+  bottom: 10px;
+  z-index: 2;
+  background: var(--ink);
+  color: var(--white);
+  padding: 12px;
+  border-radius: 10px;
+}
+#status:empty {
+  display: none;
+}
+article {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  overflow-wrap: anywhere;
+}
+article p {
+  color: var(--ink);
+  white-space: pre-wrap;
+  margin: 10px 0;
+}
+article strong {
+  display: block;
+  padding: 11px 13px;
+  background: #e2ecdc;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+article aside {
+  color: var(--accent);
+  font-size: 14px;
+}
+summary {
+  cursor: pointer;
+  padding: 8px 0;
+}
+footer {
+  margin-top: 25px;
+  border-top: 1px solid var(--line);
+  padding: 15px 0 30px;
+}
+#answers .dim {
+  margin: 8px 0;
+}
+.entry button {
+  font-size: 21px;
+}
+#clear {
+  font-size: 14px;
+}
+.row {
+  flex-wrap: wrap;
+}
+#manual {
+  font-size: 15px;
+}
+#clarification {
+  color: var(--accent);
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  .workspace {
+    grid-template-columns: 100%;
+    gap: 20px;
+  }
+  .chat {
+    position: static;
+  }
+  #start {
+    margin: 30px 0;
+  }
+  #health {
+    font-size: 10px;
+    max-width: 50%;
+  }
+  .entry {
+    grid-template-columns: minmax(0, 1fr) 76px 32px;
+  }
+  h2 {
+    font-size: 27px;
+  }
+  #answers {
+    min-width: 0;
+  }
+  .row {
+    gap: 4px;
+  }
+}
+#examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin: 18px 0 10px;
+}
+#examples button {
+  font-size: 15px;
+  text-align: left;
+  min-width: 0;
+  line-height: 1.25;
+  padding: 0 0 2px;
+}
+#examples img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.77;
+  object-fit: cover;
+  margin-bottom: 6px;
+  border-radius: 10px;
+}
+#examples button:hover img {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+#examples button:nth-child(2) img {
+  object-position: 50% 68%;
+}
+#examples button:nth-child(4) img {
+  object-position: 50% 75%;
+}
+footer details {
+  margin-top: 10px;
+}
+footer summary {
+  cursor: pointer;
+}
+#manual {
+  display: block;
+  margin: auto;
+}
+#pick {
+  padding: 12px;
+}
+#drop {
+  margin: 12px 0 8px;
+}
+@media (max-width: 520px) {
+  #examples {
+    column-gap: 8px;
+    row-gap: 12px;
+  }
+  #examples img {
+    aspect-ratio: 1.1;
+  }
+  #examples button {
+    font-size: 13px;
+  }
+  #start {
+    margin: 17px auto;
+  }
+  #start h1 {
+    font-size: 34px;
+  }
+  #start p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 360px) {
+  #examples {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #examples img {
+    aspect-ratio: 1.7;
+  }
+}

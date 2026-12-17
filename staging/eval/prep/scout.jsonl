@@ -1,0 +1,12 @@
+{"i":0,"dish":"Baba Ghanoush","ingredients":["mushroom","parsley","oil"],"focus":"mushroom","question":"Does “mushroom” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["mushroom"],"elapsed":1.92}
+{"i":0,"withNote":false,"result":{"dish":"Baba Ghanoush","ingredients":["eggplant","tahini","lemon"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.48}}
+{"i":0,"withNote":true,"result":{"dish":"Baba Ghanoush","ingredients":["eggplant","tahini","lemon"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.6}}
+{"i":1,"dish":"Hummus","ingredients":["hummus","olive oil","parsley","sumac"],"focus":"hummus","question":"Does “hummus” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["hummus"],"elapsed":2.05}
+{"i":1,"withNote":true,"result":{"dish":"Hummus","ingredients":["chickpeas","tahini","lemon"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.83}}
+{"i":1,"withNote":false,"result":{"dish":"Hummus","ingredients":["chickpeas","tahini","lemon"],"events":["Text inference · 3 confirmed foods"],"elapsed":1.39}}
+{"i":2,"dish":"Chicken Rice","ingredients":["rice","chicken","tomato sauce"],"focus":"tomato sauce","question":"Does “tomato sauce” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomato sauce"],"elapsed":1.82}
+{"i":2,"withNote":false,"result":{"dish":"Chicken Biryani","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.47}}
+{"i":2,"withNote":true,"result":{"dish":"Jollof Rice","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":2.5}}
+{"i":3,"dish":"Egg Rice","ingredients":["rice","eggs","carrots"],"focus":"rice","question":"Does “rice” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["rice"],"elapsed":1.9}
+{"i":3,"withNote":true,"result":{"dish":"Biryani","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods + preparation note"],"elapsed":0.93}}
+{"i":3,"withNote":false,"result":{"dish":"Chicken Biryani","ingredients":["chicken","rice","spices"],"events":["Text inference · 3 confirmed foods"],"elapsed":0.59}}

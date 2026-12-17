@@ -1,0 +1,182 @@
+[
+  {
+    "id": 0,
+    "reference": "hummus",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hummus_dish.jpg",
+    "sha256": "ebbc45f187a2016bd8146ca27c63f979e099969cab8d9cf72281fe80f9cce4e3",
+    "page": "https://commons.wikimedia.org/wiki/File:Hummus_dish.jpg",
+    "split": "dev",
+    "accepted": [
+      "hummus",
+      "houmous",
+      "hummous"
+    ]
+  },
+  {
+    "id": 1,
+    "reference": "kibbeh",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kibbe.jpg",
+    "sha256": "0bbffc7fb79aabea9142f5acc79d9f599777b8343232b3bc190ea6cff0898bb2",
+    "page": "https://commons.wikimedia.org/wiki/File:Kibbe.jpg",
+    "split": "dev",
+    "accepted": [
+      "kibbeh",
+      "kibbe",
+      "kibba",
+      "kibbi",
+      "kubbeh",
+      "kubbah",
+      "kebbeh"
+    ]
+  },
+  {
+    "id": 2,
+    "reference": "mansaf",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D8%B7%D8%A8%D9%82_%D9%85%D9%86%D8%B3%D9%81.jpg",
+    "sha256": "3d5592eac646023b18c4cadda119449f9dfbeaf77368f9b034e8ca39fec6e3ef",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A8%D9%82_%D9%85%D9%86%D8%B3%D9%81.jpg",
+    "split": "dev",
+    "accepted": [
+      "mansaf",
+      "mansif"
+    ]
+  },
+  {
+    "id": 3,
+    "reference": "kunafa",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/%D0%9A%D1%83%D0%BD%D0%B0%D1%84%D0%B0.jpg",
+    "sha256": "30c2ab68d177f891169bec613191bae4a2b7b3d8bd0e468fcd0a8e6683979655",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D0%BD%D0%B0%D1%84%D0%B0.jpg",
+    "split": "dev",
+    "accepted": [
+      "kunafa",
+      "kanafeh",
+      "knafeh",
+      "knafa",
+      "kunefe",
+      "kunafah",
+      "knafe",
+      "konafa",
+      "kunafeh"
+    ]
+  },
+  {
+    "id": 4,
+    "reference": "tabbouleh",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tabouleh.jpg",
+    "sha256": "0492cff5d1036bf2850322fe2b9d6ce9fd8e1851447a16806457870765f1b6d3",
+    "page": "https://commons.wikimedia.org/wiki/File:Tabouleh.jpg",
+    "split": "dev",
+    "accepted": [
+      "tabbouleh",
+      "tabouleh",
+      "tabouli",
+      "tabbouli"
+    ]
+  },
+  {
+    "id": 5,
+    "reference": "ful medames",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+    "sha256": "6e4b8fadfea3e9bd1402cd99bb8264fc6a83e8c1dbddb436fb9df29bb90da779",
+    "page": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg",
+    "split": "dev",
+    "accepted": [
+      "ful medames",
+      "foul medames",
+      "ful mudammas",
+      "foul mudammas",
+      "ful",
+      "foul"
+    ]
+  },
+  {
+    "id": 6,
+    "reference": "fattoush",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Fattoush.JPG",
+    "sha256": "91c52256f8d3bc556d473b5b70622d285a0a51429a8f3713d3fff63ccf81436d",
+    "page": "https://commons.wikimedia.org/wiki/File:Fattoush.JPG",
+    "split": "holdout",
+    "accepted": [
+      "fattoush",
+      "fatoush",
+      "fattush"
+    ]
+  },
+  {
+    "id": 7,
+    "reference": "maqluba",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Maqluba.jpg",
+    "sha256": "1b85fbfa0b1745da0f903f8f67f105f2f36cff6e66b3ae68a9a3487294bf38ca",
+    "page": "https://commons.wikimedia.org/wiki/File:Maqluba.jpg",
+    "split": "holdout",
+    "accepted": [
+      "maqluba",
+      "maqlouba",
+      "maklouba",
+      "makluba",
+      "maqlubah",
+      "maqloubeh",
+      "makloubeh"
+    ]
+  },
+  {
+    "id": 8,
+    "reference": "baklava",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Baklava.jpg",
+    "sha256": "d760d3c73633ee2c8e4c86de30924a21c57f173712db722f22d6cf89ccbf0c89",
+    "page": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
+    "split": "holdout",
+    "accepted": [
+      "baklava",
+      "baklawa"
+    ]
+  },
+  {
+    "id": 9,
+    "reference": "mujaddara",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mujaddara.jpg",
+    "sha256": "86704e5c2dc096dae4a3ff149922ac695b5bb462cf007a511c3db6061d75f184",
+    "page": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg",
+    "split": "holdout",
+    "accepted": [
+      "mujaddara",
+      "mujadara",
+      "majadra",
+      "mejadra",
+      "mujadarah",
+      "moujadara"
+    ]
+  },
+  {
+    "id": 10,
+    "reference": "dolma grape leaves",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dolma_with_Grape_Leaves.jpg",
+    "sha256": "ebb3f000f6f999664f91150e1b129a092c0ac896351952782dede61153a91bb9",
+    "page": "https://commons.wikimedia.org/wiki/File:Dolma_with_Grape_Leaves.jpg",
+    "split": "holdout",
+    "accepted": [
+      "dolma",
+      "dolmas",
+      "dolmades",
+      "warak enab",
+      "stuffed grape leaves",
+      "stuffed vine leaves",
+      "sarma"
+    ]
+  },
+  {
+    "id": 11,
+    "reference": "kabsa",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kabsa.jpg",
+    "sha256": "3f3f2ee5b7b17280da32ac0837055cd5b8ddb59d9153e8202658b61a267a1ff7",
+    "page": "https://commons.wikimedia.org/wiki/File:Kabsa.jpg",
+    "split": "holdout",
+    "accepted": [
+      "kabsa",
+      "kabsah",
+      "kabseh",
+      "kabse"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+name: PlateLens agent checks
+on:
+  pull_request:
+    paths: ['agent/**', 'staging/**', 'demo/assets/*.jpg', '.github/workflows/agent.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - run: node --check agent/ui/app.js
+      - name: Build the public Worker and run offline checks
+        run: |
+          OUT="$RUNNER_TEMP/platelens-dist"
+          python3 -B staging/build.py "$OUT"
+          node --check "$OUT/public/app.js"
+          cp staging/test.mjs "$OUT/"
+          node --test "$OUT/test.mjs"
+      - name: Run offline contract tests during container build
+        run: docker build -f agent/Dockerfile -t platelens-ci .
+      - name: Check service without a model or development cache
+        run: |
+          docker run --rm --name preview -d -p 127.0.0.1:8000:8000 platelens-ci
+          trap 'docker stop preview' EXIT
+          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:8000/health | python -c 'import json,sys; assert json.load(sys.stdin)["ready"] is False'
+          curl -fsS http://127.0.0.1:8000/lookup -H 'Content-Type: application/json' -d '{"name":"rice"}' | python -c 'import json,sys; assert json.load(sys.stdin)[0]["id"]==168878'

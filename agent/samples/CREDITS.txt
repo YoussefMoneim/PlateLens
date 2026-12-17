@@ -1,0 +1,29 @@
+PlateLens · Six photo tests
+
+Open http://127.0.0.1:18779/ when the local app is running. Click a sample or select one of these files. The names are for your reference only. Each JPEG is processed by the same local model. No precomputed output is included.
+
+Photos via Wikimedia Commons. All photos were resized and re-encoded with metadata removed. The adapted Koshari image remains licensed under CC BY-SA 4.0.
+
+1. Koshari — Dina Said
+https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+2. Smoothie bowl — Toa Heftiba
+https://commons.wikimedia.org/wiki/File:Smoothie_Bowl_(Unsplash).jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+3. Burger & fries — Yotam Nachum
+https://commons.wikimedia.org/wiki/File:Klompus_Burger_With_Smoked_Goose_Breast_and_French_Fries.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+4. Pancakes — Alisa Anton
+https://commons.wikimedia.org/wiki/File:Millennial_Pink_Pancakes_(Unsplash).jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+5. Sushi — Benoît Prieur
+https://commons.wikimedia.org/wiki/File:Sushi_from_La_Perle_Sushi_%28take_away%29_-_Caluire-et-Cuire_-_1.JPG
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+6. Pizza — Thomas Schweighofer
+https://commons.wikimedia.org/wiki/File:Margherita_PIzza_%28Unsplash%29.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/

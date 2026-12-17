@@ -1,0 +1,5 @@
+{"i":0,"detail":"Live analysis could not finish. Try again later. No saved answer was substituted."}
+{"i":2,"dish":"Tomato Stew","ingredients":["tomatoes","peppers"],"focus":"tomatoes","question":"Does “tomatoes” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomatoes"],"elapsed":1.44}
+{"id":170457,"food":"Tomatoes, red, ripe, raw, year round average","excluded":["peppers"],"kcal":18}
+{"i":3,"dish":"Turkish stew","ingredients":["tomato","parsley"],"focus":"tomato","question":"Does “tomato” belong in this meal? Edit the name if you know the type or preparation.","uncertain":["tomato"],"elapsed":1.34}
+{"id":170457,"food":"Tomatoes, red, ripe, raw, year round average","excluded":["parsley"],"kcal":18}
